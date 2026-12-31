@@ -1,0 +1,7 @@
+# Security / Seguridad
+
+A public template is code, not a financial workspace. Deploy only your **own private copy**, with Vercel Authentication set to **All Deployments** and verified signed out at the app and API. The GitHub token remains in Vercel Production secrets; no tokens are required for the automated test suite. Enable writes only after verifying read-only behavior. Never commit actual data or export backups to the code branch, public directory, public template, or CI artifacts.
+
+If you find a security problem, avoid posting credentials, personal data, proof-of-concept financial files, or deployment details in a public issue. Use GitHub's private vulnerability reporting if enabled, or contact the maintainer privately. Rotate affected tokens, disable writes, and remove any public exposure before restoring service.
+
+Una plantilla pública contiene código, no registros financieros. Despliega solo tu copia privada con Vercel Authentication (All Deployments) y comprueba la aplicación y API sin sesión. Mantén el token secreto en Production. No subas datos reales ni respaldos a la rama de código, carpeta pública, plantilla ni artefactos de CI. Si detectas un problema, evita publicar datos o credenciales en issues; utiliza el reporte privado de vulnerabilidades si está habilitado o contacta al responsable de forma privada. Rota tokens afectados y deshabilita escritura antes de recuperar el servicio.
